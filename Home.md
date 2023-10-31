@@ -26,6 +26,6 @@ Zo heb ik de [Andersson Bell](https://koeenm.github.io/adsb-site-remake/) websit
 
 Wat ik minder goed vond gaan is documenteren. Ik heb het gevoel dat ik er nog veel aan kan werken en dat ik vooral meer op tijd moet beginnen met documenteren. En specifieker op de gedragsindicatoren en -criteria in gaan, aangezien ik soms nog wat te vaag mijn bewijslast gaf. Natuurlijk kan ik nog stukken beter worden in html, css en zeker javascript maar dat kost ook gewoon nog een kwestie van tijd.
 
-In de nabije toekomst wil ik animaties leren maken en uitvinden hoe ik het tabben door mijn website heen kan verbeteren, want daarmee ben ik tegen een paar dingen aangelopen. Uiteindelijk hoop ik gewoon eerst dit eerste jaar te halen en daarna mijn diploma. Ik wil ook nog dit schooljaar het liefste de Dolomieten of Alpen of bergen in West Noorwegen beklimmen. Maar dan moet ik nog even goed sparen, aangezien ik ook graag nieuwe schoenen wil
+In de nabije toekomst wil ik animaties leren maken en uitvinden hoe ik het tabben door mijn website heen kan verbeteren, want daarmee ben ik tegen een paar dingen aangelopen. Uiteindelijk hoop ik gewoon eerst dit eerste jaar te halen en daarna mijn diploma. Ik wil ook nog dit schooljaar het liefste de Dolomieten of Alpen of bergen in West Noorwegen beklimmen. Maar dan moet ik nog even goed sparen, aangezien ik ook graag nieuwe schoenen wil.
 
  
