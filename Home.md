@@ -22,7 +22,7 @@ Ik heb wel zin om animaties te leren in de toekomst en om nieuwe schoenen te kop
 ## Wat ging er goed en minder goed ?
 
 Ik ben gewoon heel veel gaan coderen en gewoon websites nagebouwd van al bestaande websites. Ik ging dan de layout bijvoorbeeld nabouwen, zo heb ik verschillende soorten ingedeelde websites leren maken en veel verschillende dingen van css en html geleerd. De les over grid en de dinsdag-ochtend workshop van Sanne over flex hielpen mij hier ook heel erg mee. Ik maakte dan de websites na, op eentje met nog extra pagina's in de website, die ik heb opgevuld met eigen content.
-Zo heb ik de [Andersson Bell]( koeenm.github.io/adsb-site-remake/ ) website nagemaakt en bijvoorbeeld ook de homepagina van de . website nagemaakt. Dit ging opzich wel goed zeker nadat ik zoveel met html en css had gewerkt.
+Zo heb ik de [Andersson Bell]( koeenm.github.io/adsb-site-remake/ ) website nagemaakt en bijvoorbeeld ook de homepagina van de [Arc'teryx](https://koeenm.github.io/arc-teryx-rebuild/) website nagemaakt. Dit ging opzich wel goed zeker nadat ik zoveel met html en css had gewerkt.
 
 Wat ik minder goed vond gaan is documenteren. Ik heb het gevoel dat ik er nog veel aan kan werken en dat ik vooral meer op tijd moet beginnen met documenteren. En specifieker op de gedragsindicatoren en -criteria in gaan, aangezien ik soms nog wat te vaag mijn bewijslast gaf.
 
