@@ -19,6 +19,13 @@ Wat nog mogelijke obstakels zijn in de toekomst zijn mijn instabiliteiten.
 
 Ik heb wel zin om animaties te leren in de toekomst en om nieuwe schoenen te kopen.
 
-## Structuren
+## Wat ging er goed en minder goed ?
+
+Ik ben gewoon heel veel gaan coderen en gewoon websites nagebouwd van al bestaande websites. Ik ging dan de layout bijvoorbeeld nabouwen, zo heb ik verschillende soorten ingedeelde websites leren maken en veel verschillende dingen van css en html geleerd. De les over grid en de dinsdag-ochtend workshop van Sanne over flex hielpen mij hier ook heel erg mee. Ik maakte dan de websites na, op eentje met nog extra pagina's in de website, die ik heb opgevuld met eigen content.
+Zo heb ik de [Andersson Bell]( koeenm.github.io/adsb-site-remake/ ) website nagemaakt en bijvoorbeeld ook de homepagina van de . website nagemaakt. Dit ging opzich wel goed zeker nadat ik zoveel met html en css had gewerkt.
+
+Wat ik minder goed vond gaan is documenteren. Ik heb het gevoel dat ik er nog veel aan kan werken en dat ik vooral meer op tijd moet beginnen met documenteren. En specifieker op de gedragsindicatoren en -criteria in gaan, aangezien ik soms nog wat te vaag mijn bewijslast gaf.
+
+In de nabije toekomst wil ik animaties leren maken en uitvinden hoe ik het tabben door mijn website heen kan verbeteren, want daarmee ben ik tegen een paar dingen aangelopen. Uiteindelijk hoop ik gewoon eerst dit eerste jaar te halen en daarna mijn diploma. Ik wil ook nog dit schooljaar het liefste de Dolomieten of Alpen of bergen in West Noorwegen beklimmen. Maar dan moet ik nog even goed sparen, aangezien ik ook graag nieuwe schoenen wil
 
  
